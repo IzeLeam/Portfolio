@@ -22,9 +22,9 @@ export default function Contact() {
                 {...(external && { target: "_blank", rel: "noopener noreferrer" })}
                 className="group flex items-center gap-3 py-3 text-sm transition-colors duration-300"
               >
-                <span className="text-ivory group-hover:text-claret transition-colors duration-300">{link.label}</span>
+                <span className="text-parchment group-hover:text-amber transition-colors duration-300">{link.label}</span>
                 {link.detail && <span className="truncate text-smoke">{link.detail}</span>}
-                <svg className="ml-auto h-4 w-4 shrink-0 text-smoke transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-claret" stroke="currentColor" fill="none" strokeWidth="1.25" viewBox="0 0 24 24" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+                <svg className="ml-auto h-4 w-4 shrink-0 text-smoke transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-amber" stroke="currentColor" fill="none" strokeWidth="1.25" viewBox="0 0 24 24" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
                   <path d="M7 17 17 7" />
                   <path d="M7 7h10v10" />
                 </svg>

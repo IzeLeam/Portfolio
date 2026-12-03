@@ -13,7 +13,7 @@ export default function Career() {
         {stats.map((s) => (
           <div key={s.label} className="flex items-baseline justify-between gap-4 border-b border-line py-3">
             <dt className="text-smoke">{s.label}</dt>
-            <dd className="font-serif text-2xl lining-nums text-ivory">{s.value}</dd>
+            <dd className="font-serif text-[1.75rem] font-semibold leading-none lining-nums text-amber">{s.value}</dd>
           </div>
         ))}
       </dl>

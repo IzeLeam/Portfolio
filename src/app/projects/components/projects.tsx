@@ -43,10 +43,10 @@ export default function Projects() {
               rel="noopener noreferrer"
               className="group grid gap-x-8 gap-y-1 py-4 sm:grid-cols-[minmax(0,14rem)_1fr_auto]"
             >
-              <h3 className="font-serif text-xl leading-snug transition-colors duration-300 group-hover:text-claret">{p.name}</h3>
+              <h3 className="font-serif text-2xl font-semibold leading-snug transition-colors duration-300 group-hover:text-amber">{p.name}</h3>
               <p className="leading-relaxed text-smoke">
                 {p.description || "Pas de description."}
-                {p.languages.length > 0 && <span className="mt-1 block text-sm text-ivory/80">{p.languages.slice(0, 3).join(", ")}</span>}
+                {p.languages.length > 0 && <span className="mt-1 block text-sm text-parchment/80">{p.languages.slice(0, 3).join(", ")}</span>}
               </p>
               <p className="text-sm text-smoke sm:text-right">
                 {dateFmt.format(new Date(p.updatedAt))}

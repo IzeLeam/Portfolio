@@ -11,8 +11,8 @@ export default function Hero() {
   useEffect(() => setDate(formatDate()), []);
 
   return (
-    <section className="panel flex min-h-[260px] flex-col justify-end gap-6 sm:min-h-[320px] sm:p-8 lg:p-10">
-      <h1 className="max-w-2xl font-serif text-3xl leading-tight sm:text-4xl">
+    <section className="panel flex min-h-[260px] border-green-700 bg-green-700 flex-col justify-end gap-6 sm:min-h-[320px] sm:p-8 lg:p-10">
+      <h1 className="max-w-2xl font-serif text-4xl font-semibold leading-[1.08] sm:text-5xl">
         Développeur full-stack spécialisé en cybersécurité, basé à Rennes.
       </h1>
       <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 text-smoke">

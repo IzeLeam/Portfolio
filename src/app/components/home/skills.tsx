@@ -27,7 +27,7 @@ export default function Skills() {
           <div key={g.name}>
             <dt className="mb-1 text-smoke">{g.name}</dt>
             <dd>
-              <ul className="flex flex-wrap gap-x-4 gap-y-1 leading-relaxed text-ivory">
+              <ul className="flex flex-wrap gap-x-4 gap-y-1 leading-relaxed text-parchment">
                 {g.items.map((item) => (
                   <li key={item}>{item}</li>
                 ))}

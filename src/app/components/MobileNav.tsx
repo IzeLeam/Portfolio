@@ -14,7 +14,7 @@ export default function MobileNav() {
 
   return (
     <>
-      <header className="wood fixed inset-x-0 top-0 z-50 border-b border-line px-4 py-3 lg:hidden">
+      <header className="bg-green-900 fixed inset-x-0 top-0 z-50 border-b border-line px-4 py-3 lg:hidden">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-3">
             <Image
@@ -22,16 +22,16 @@ export default function MobileNav() {
               alt="Luca Pourceau"
               width={80}
               height={80}
-              className="h-10 w-10 rounded-full border border-line object-cover grayscale-[15%]"
+              className="h-10 w-10 rounded-full object-cover"
             />
             <div>
-              <p className="font-serif text-lg leading-tight">Luca Pourceau</p>
+              <p className="font-semibold leading-tight">Luca Pourceau</p>
               <p className="text-sm text-smoke">Cybersécurité et développement</p>
             </div>
           </div>
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="flex h-11 w-11 items-center justify-center text-ivory"
+            className="flex h-11 w-11 items-center justify-center text-parchment"
             aria-label={isOpen ? "Fermer le menu" : "Ouvrir le menu"}
             aria-expanded={isOpen}
           >
@@ -51,7 +51,7 @@ export default function MobileNav() {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               transition={{ duration: 0.3 }}
-              className="fixed inset-0 z-40 bg-black/70 lg:hidden"
+              className="fixed inset-0 z-40 bg-walnut-900/80 lg:hidden"
               onClick={() => setIsOpen(false)}
             />
             <motion.nav
@@ -59,7 +59,7 @@ export default function MobileNav() {
               animate={{ x: 0 }}
               exit={{ x: "-100%" }}
               transition={{ duration: 0.4, ease }}
-              className="wood fixed inset-y-0 left-0 z-50 flex w-72 flex-col border-r border-line pt-20 lg:hidden"
+              className="bg-green-900 fixed inset-y-0 left-0 z-50 flex w-72 flex-col border-r border-line pt-20 lg:hidden"
               aria-label="Navigation principale"
             >
               <ul className="flex-1 py-4">
@@ -72,7 +72,7 @@ export default function MobileNav() {
                         onClick={() => setIsOpen(false)}
                         aria-current={active ? "page" : undefined}
                         className={`flex items-center gap-4 px-6 py-3.5 transition-colors duration-300 ${
-                          active ? "bg-black/20 text-ivory" : "text-smoke hover:text-ivory"
+                          active ? "bg-green-700 text-parchment" : "text-smoke hover:text-parchment"
                         }`}
                       >
                         {link.icon}
@@ -86,7 +86,7 @@ export default function MobileNav() {
                 <a
                   href={CV_URL}
                   download
-                  className="flex w-full items-center justify-center gap-2 bg-wine px-4 py-3 text-sm text-ivory transition-colors duration-300 hover:bg-[#7f2234]"
+                  className="flex w-full items-center justify-center gap-2 rounded-[2px] bg-amber px-4 py-3 text-sm font-semibold text-walnut-900 transition-colors duration-300 hover:bg-[#f0b456]"
                 >
                   {downloadIcon}
                   Télécharger le CV

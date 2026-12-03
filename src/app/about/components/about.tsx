@@ -3,7 +3,7 @@ export default function About() {
     <section className="panel">
       <h2 className="panel-title">À propos
       </h2>
-      <div className="space-y-4 leading-relaxed text-ivory/85">
+      <div className="space-y-4 leading-relaxed text-parchment/85">
         <p>
           Diplômé d’un Master en cybersécurité, j’ai quatre ans d’expérience en informatique, comme développeur et comme
           chef de projet.

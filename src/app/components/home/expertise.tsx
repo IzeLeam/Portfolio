@@ -36,7 +36,7 @@ export default function Expertise() {
                 aria-expanded={isOpen}
                 aria-controls={`expertise-${i}`}
               >
-                <span className={`flex-1 transition-colors duration-300 ${isOpen ? "text-claret" : "text-ivory"}`}>{item.name}</span>
+                <span className={`flex-1 transition-colors duration-300 ${isOpen ? "text-amber" : "text-parchment"}`}>{item.name}</span>
                 <svg
                   className={`h-4 w-4 text-smoke transition-transform duration-300 ${isOpen ? "rotate-45" : ""}`}
                   stroke="currentColor" fill="none" strokeWidth="1.25" viewBox="0 0 24 24" strokeLinecap="round" aria-hidden

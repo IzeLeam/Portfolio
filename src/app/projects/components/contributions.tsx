@@ -5,7 +5,7 @@ import { fetchJSONOnce } from "@/lib/fetchOnce";
 
 type ContributionDay = { date: string; count: number };
 
-const palette = ["#2a2522", "#4a1a24", "#6e1b2b", "#9a3445", "#cd6e7c"];
+const palette = ["#2e2218", "#5a3a1c", "#8c5110", "#c17f25", "#e8a23d"];
 const CELL = 15;
 const TOP = 22;
 const monthFmt = new Intl.DateTimeFormat("fr-FR", { month: "short", timeZone: "UTC" });
@@ -91,7 +91,7 @@ export default function Contributions() {
       </div>
       <div className="mt-4 flex items-center text-sm text-smoke">
         <span>
-          <span className="font-serif text-lg text-ivory">{days ? total : "…"}</span> contributions sur l’année
+          <span className="font-semibold text-parchment">{days ? total : "…"}</span> contributions sur l’année
         </span>
         <span className="ml-auto flex items-center gap-1.5">
           Moins

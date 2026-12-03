@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Jost, Bodoni_Moda } from "next/font/google";
+import { Figtree, Cormorant_Garamond } from "next/font/google";
 import "./globals.css";
 import SideBar from "./components/SideBar";
 import MobileNav from "./components/MobileNav";
@@ -17,8 +17,8 @@ const siteKeywords = [
   "Rennes"
 ];
 
-const jost = Jost({ subsets: ["latin"], variable: "--font-jost" });
-const bodoni = Bodoni_Moda({ subsets: ["latin"], variable: "--font-bodoni" });
+const figtree = Figtree({ subsets: ["latin"], variable: "--font-figtree" });
+const cormorant = Cormorant_Garamond({ subsets: ["latin"], weight: "600", variable: "--font-cormorant" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -98,12 +98,12 @@ export default function RootLayout({
     <html lang="fr">
       <head>
         <link rel="preload" as="image" href="/pfp.png" />
-        <meta name="theme-color" content="#161514" />
+        <meta name="theme-color" content="#16110C" />
         <meta name="color-scheme" content="dark only" />
         <meta name="author" content={fullName} />
         <meta name="application-name" content={`${fullName} Portfolio`} />
       </head>
-      <body className={`${jost.variable} ${bodoni.variable} font-sans antialiased`}>
+      <body className={`${figtree.variable} ${cormorant.variable} font-sans antialiased`}>
         <SideBar />
         <MobileNav />
         <main className="min-h-screen w-full lg:ml-[18%] lg:w-[82%]">
