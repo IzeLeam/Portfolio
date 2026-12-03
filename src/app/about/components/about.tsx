@@ -1,52 +1,24 @@
-"use client";
-
-import React, { useState } from "react";
-
 export default function About() {
-  const [expanded, setExpanded] = useState(false);
-  const preview = "Diplomé d’un Master en Cybersécurité, j’ai également 4 ans d’expérience dans le domaine informatique en tant que développeur mais aussi en tant que chef de projet. Mon expérience a été principalement acquise dans le domaine du conseil aux clients en tant qu’indépendant. Leader dynamique, je privilégie le partenariat et le travail en équipe pour atteindre les objectifs...";
-  const full = (
-    <>
-      Diplomé d’un Master en Cybersécurité, j’ai également 4 ans d’expérience dans le domaine informatique en tant que développeur mais aussi en tant que chef de projet. Mon expérience a été principalement acquise dans le domaine du conseil aux clients en tant qu’indépendant. Leader dynamique, je privilégie le partenariat et le travail en équipe pour atteindre les objectifs.
-      <br />
-      - Grande capacité à initier le changement, à le gérer et à s’y adapter
-      <br />
-      - Solides capacités à mettre en place des équipes mobilisées et efficaces
-      <br />
-      - Capable de proposer des solutions innovantes
-      <br />
-      - Orienté vers la satisfaction du client et la valeur ajoutée à l’entreprise
-    </>
-  );
   return (
-    <section className="w-full relative p-6 border border-[#333]">
-      <h2 className="flex items-center text-2xl font-bold mb-2">
-        <svg
-          stroke="currentColor"
-          fill="none"
-          strokeWidth="2"
-          viewBox="0 0 24 24"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          height="1em"
-          width="1em"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <circle cx="12" cy="8" r="5"></circle>
-          <path d="M20 21a8 8 0 0 0-16 0"></path>
+    <section className="panel">
+      <h2 className="panel-title">
+        <svg stroke="currentColor" fill="none" strokeWidth="1.25" viewBox="0 0 24 24" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+          <circle cx="12" cy="8" r="5" />
+          <path d="M20 21a8 8 0 0 0-16 0" />
         </svg>
-        <span className="ml-2">À propos</span>
+        À propos
       </h2>
-      <p className="mt-4 text-justify text-sm">
-        {expanded ? full : preview}
-      </p>
-      <button
-        className="mt-2 text-sm text-blue-400 hover:underline focus:outline-none cursor-pointer"
-        onClick={() => setExpanded((v) => !v)}
-        aria-expanded={expanded}
-      >
-        {expanded ? "Voir moins" : "Voir plus"}
-      </button>
+      <div className="space-y-4 text-sm leading-relaxed text-ivory/85 sm:text-base">
+        <p>
+          Diplômé d’un Master en cybersécurité, j’ai quatre ans d’expérience en informatique, comme développeur et comme
+          chef de projet.
+        </p>
+        <p>
+          J’ai surtout travaillé en indépendant, directement avec les clients : comprendre le besoin, cadrer le projet,
+          livrer, puis assurer le suivi. J’aime travailler en équipe, et je sais la monter et la coordonner quand le
+          projet l’exige.
+        </p>
+      </div>
     </section>
   );
 }

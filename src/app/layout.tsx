@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import SideBar from "./components/SideBar";
 import MobileNav from "./components/MobileNav";
@@ -11,22 +11,14 @@ const jobTitle = "Expert en Cybersécurité & Lead Développeur Indépendant";
 const siteDescription = "Portfolio officiel de Luca Pourceau : cybersécurité, développement web, projets, expertise technique et veille sécurité.";
 const siteKeywords = [
   "Luca Pourceau",
-  "Portfolio Luca Pourceau",
-  "Développeur indépendant",
   "Cybersécurité",
-  "Cyber sécurité étudiant",
-  "Lead développeur",
-  "Développeur web",
-  "Security student",
-  "Cybersecurity portfolio",
-  "Next.js developer",
-  "Fullstack developer"
+  "Développeur full-stack",
+  "Développeur indépendant",
+  "Rennes"
 ];
 
-const inter = Inter({
-  weight: '400',
-  subsets: ['latin'],
-})
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
+const playfair = Playfair_Display({ subsets: ["latin"], variable: "--font-playfair" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -40,12 +32,7 @@ export const metadata: Metadata = {
   creator: fullName,
   publisher: fullName,
   alternates: {
-    canonical: siteUrl,
-    languages: {
-      'fr-FR': `${siteUrl}/`,
-      'en-US': `${siteUrl}/?lang=en`,
-      'ru-RU': `${siteUrl}/?lang=ru`
-    }
+    canonical: siteUrl
   },
   openGraph: {
     title: `${fullName} - Portfolio`,
@@ -94,7 +81,6 @@ export default function RootLayout({
       'Web Development',
       'JavaScript',
       'Java',
-      'Content Creators developer',
       'C/C++',
       'Next.js',
       'Security Auditing'
@@ -105,33 +91,26 @@ export default function RootLayout({
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: `${fullName} Portfolio`,
-    url: siteUrl,
-    potentialAction: {
-      '@type': 'SearchAction',
-      target: `${siteUrl}/?q={search_term_string}`,
-      'query-input': 'required name=search_term_string'
-    }
+    url: siteUrl
   };
 
   return (
     <html lang="fr">
       <head>
         <link rel="preload" as="image" href="/pfp.png" />
-        <meta name="theme-color" content="#000000" />
+        <meta name="theme-color" content="#161514" />
         <meta name="color-scheme" content="dark only" />
         <meta name="author" content={fullName} />
         <meta name="application-name" content={`${fullName} Portfolio`} />
       </head>
-      <body className={`${inter.className} bg-black text-white`}>
-          <div className="hidden lg:block">
-            <SideBar />
+      <body className={`${inter.variable} ${playfair.variable} font-sans antialiased`}>
+        <SideBar />
+        <MobileNav />
+        <main className="min-h-screen w-full lg:ml-[18%] lg:w-[82%]">
+          <div className="flex min-h-screen flex-col gap-3 p-3 sm:gap-4 sm:p-4">
+            {children}
           </div>
-          <MobileNav />
-          <section className="lg:ml-[18%] lg:w-[82%] w-full min-h-screen">
-            <div className="flex flex-col p-2 sm:p-4 gap-2 sm:gap-4 min-h-screen">
-              {children}
-            </div>
-          </section>
+        </main>
         <Script id="ld-person" type="application/ld+json" strategy="afterInteractive">
           {JSON.stringify(personJsonLd)}
         </Script>
