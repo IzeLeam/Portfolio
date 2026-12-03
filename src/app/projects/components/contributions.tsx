@@ -7,7 +7,7 @@ type ContributionDay = { date: string; count: number };
 
 const palette = ["#2a2522", "#4a1a24", "#6e1b2b", "#9a3445", "#cd6e7c"];
 const CELL = 15;
-const TOP = 20;
+const TOP = 22;
 const monthFmt = new Intl.DateTimeFormat("fr-FR", { month: "short", timeZone: "UTC" });
 const dayFmt = new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
@@ -60,18 +60,11 @@ export default function Contributions() {
 
   return (
     <section className="panel">
-      <h2 className="panel-title">
-        <svg stroke="currentColor" fill="none" strokeWidth="1.25" viewBox="0 0 24 24" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-          <path d="M8 2v4M16 2v4" />
-          <rect width="18" height="18" x="3" y="4" rx="2" />
-          <path d="M3 10h18" />
-        </svg>
-        Contributions
-      </h2>
+      <h2 className="panel-title">Contributions</h2>
       <div className="w-full overflow-x-auto" dir="rtl">
         <svg style={{ direction: "ltr" }} width={weeks * CELL} height={TOP + 7 * CELL} className="block text-smoke" role="img" aria-label={`${total} contributions sur GitHub cette année`}>
           {months.map((m) => (
-            <text key={m.x} x={m.x} y={0} dominantBaseline="hanging" fill="currentColor" fontSize="11">
+            <text key={m.x} x={m.x} y={0} dominantBaseline="hanging" fill="currentColor" fontSize="12">
               {m.label}
             </text>
           ))}
@@ -98,7 +91,7 @@ export default function Contributions() {
       </div>
       <div className="mt-4 flex items-center text-sm text-smoke">
         <span>
-          <span className="font-serif text-lg text-ivory">{days ? total : "—"}</span> contributions sur l’année
+          <span className="font-serif text-lg text-ivory">{days ? total : "…"}</span> contributions sur l’année
         </span>
         <span className="ml-auto flex items-center gap-1.5">
           Moins

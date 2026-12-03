@@ -13,8 +13,8 @@
 }
 
 @theme inline {
-  --font-sans: var(--font-inter), system-ui, sans-serif;
-  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-jost), system-ui, sans-serif;
+  --font-serif: var(--font-bodoni), Georgia, serif;
 }
 
 body {
@@ -33,6 +33,16 @@ body::before {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+p,
+li {
+  text-wrap: pretty;
+}
+
 ::selection {
   background: var(--color-wine);
   color: var(--color-ivory);
@@ -48,27 +58,13 @@ body::before {
     @apply relative w-full border border-line bg-panel p-4 sm:p-6;
   }
   .panel-title {
-    @apply mb-4 flex items-center gap-3 font-serif lining-nums text-2xl text-ivory sm:mb-6 sm:text-[1.75rem];
-  }
-  .panel-title > svg {
-    @apply h-5 w-5 shrink-0 text-claret;
-  }
-  .label {
-    @apply text-[0.7rem] font-medium uppercase tracking-[0.2em] text-smoke;
+    @apply mb-5 font-serif lining-nums text-2xl text-ivory sm:text-[1.75rem];
   }
   .link {
     @apply cursor-pointer text-sm text-claret underline-offset-4 transition-colors duration-300 hover:text-ivory hover:underline;
   }
-  /* Veinage bois quasi invisible, réservé aux panneaux de navigation */
   .wood {
     background-color: var(--color-wood);
-    background-image: repeating-linear-gradient(
-      92deg,
-      rgba(0, 0, 0, 0.04) 0 2px,
-      transparent 2px 7px,
-      rgba(255, 255, 255, 0.01) 7px 8px,
-      transparent 8px 13px
-    );
   }
 }
 

@@ -5,17 +5,17 @@ import { useState } from "react";
 const expertiseList = [
   {
     name: "Développement web full-stack",
-    description: "Applications web de bout en bout : interface, API, base de données et mise en production.",
+    description: "Je conçois et développe des applications web complètes, du code à la mise en production.",
   },
   {
     name: "DevSecOps",
     description:
-      "Conception et sécurisation d’infrastructures : serveurs, réseaux, conteneurs et chaînes CI/CD, de l’application métier au serveur de jeu.",
+      "Je monte et sécurise des serveurs et des chaînes de déploiement, aussi bien pour des applications métier que pour des serveurs de jeu.",
   },
   {
-    name: "Automatisation & bots",
+    name: "Automatisation et bots",
     description:
-      "Scripts et bots sur mesure pour automatiser les tâches répétitives, notamment pour des clients du secteur de la création de contenu.",
+      "J’écris des scripts et des bots sur mesure pour automatiser les tâches répétitives, souvent pour des créateurs de contenu.",
   },
 ];
 
@@ -23,13 +23,7 @@ export default function Expertise() {
   const [open, setOpen] = useState<number | null>(null);
   return (
     <section className="panel">
-      <h2 className="panel-title">
-        <svg stroke="currentColor" fill="none" strokeWidth="1.25" viewBox="0 0 24 24" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-          <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
-          <circle cx="9" cy="7" r="4" />
-          <polyline points="16 11 18 13 22 9" />
-        </svg>
-        Expertise
+      <h2 className="panel-title">Expertise
       </h2>
       <ul className="border-t border-line">
         {expertiseList.map((item, i) => {
@@ -55,7 +49,7 @@ export default function Expertise() {
                 className={`grid transition-[grid-template-rows] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`}
               >
                 <p className="overflow-hidden text-sm leading-relaxed text-smoke">
-                  <span className="block pb-4">{item.description}</span>
+                  <span className="block pb-4 text-base">{item.description}</span>
                 </p>
               </div>
             </li>

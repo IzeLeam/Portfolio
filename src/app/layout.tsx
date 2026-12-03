@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Playfair_Display } from "next/font/google";
+import { Jost, Bodoni_Moda } from "next/font/google";
 import "./globals.css";
 import SideBar from "./components/SideBar";
 import MobileNav from "./components/MobileNav";
@@ -17,8 +17,8 @@ const siteKeywords = [
   "Rennes"
 ];
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
-const playfair = Playfair_Display({ subsets: ["latin"], variable: "--font-playfair" });
+const jost = Jost({ subsets: ["latin"], variable: "--font-jost" });
+const bodoni = Bodoni_Moda({ subsets: ["latin"], variable: "--font-bodoni" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -103,7 +103,7 @@ export default function RootLayout({
         <meta name="author" content={fullName} />
         <meta name="application-name" content={`${fullName} Portfolio`} />
       </head>
-      <body className={`${inter.variable} ${playfair.variable} font-sans antialiased`}>
+      <body className={`${jost.variable} ${bodoni.variable} font-sans antialiased`}>
         <SideBar />
         <MobileNav />
         <main className="min-h-screen w-full lg:ml-[18%] lg:w-[82%]">

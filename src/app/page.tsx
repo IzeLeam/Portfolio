@@ -10,10 +10,10 @@ export default function Home() {
       <div className="flex w-full flex-col gap-3 sm:gap-4 lg:w-2/3">
         <Hero />
         <Career />
+        <Expertise />
       </div>
       <div className="flex w-full flex-col gap-3 sm:gap-4 lg:w-1/3">
         <Skills />
-        <Expertise />
         <Contact />
       </div>
     </div>

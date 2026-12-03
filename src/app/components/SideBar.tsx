@@ -42,10 +42,10 @@ export default function SideBar() {
               key={l.href}
               href={l.href}
               aria-current={active ? "page" : undefined}
-              className={`flex items-center gap-4 border-l-2 px-6 py-3 text-sm transition-colors duration-300 ${
+              className={`flex items-center gap-4 px-6 py-3 text-sm transition-colors duration-300 ${
                 active
-                  ? "border-claret bg-black/15 text-ivory"
-                  : "border-transparent text-smoke hover:bg-black/10 hover:text-ivory"
+                  ? "bg-black/20 text-ivory"
+                  : "text-smoke hover:bg-black/10 hover:text-ivory"
               }`}
             >
               {l.icon}
@@ -55,7 +55,7 @@ export default function SideBar() {
         })}
       </nav>
 
-      <footer className="mt-auto px-6 py-5 text-xs text-smoke">
+      <footer className="mt-auto px-6 py-5 text-sm text-smoke">
         © {new Date().getFullYear()} Luca Pourceau
       </footer>
     </aside>

@@ -26,7 +26,7 @@ export default function MobileNav() {
             />
             <div>
               <p className="font-serif text-lg leading-tight">Luca Pourceau</p>
-              <p className="text-xs text-smoke">Cybersécurité & Développement</p>
+              <p className="text-sm text-smoke">Cybersécurité et développement</p>
             </div>
           </div>
           <button
@@ -71,8 +71,8 @@ export default function MobileNav() {
                         href={link.href}
                         onClick={() => setIsOpen(false)}
                         aria-current={active ? "page" : undefined}
-                        className={`flex items-center gap-4 border-l-2 px-6 py-3.5 transition-colors duration-300 ${
-                          active ? "border-claret bg-black/15 text-ivory" : "border-transparent text-smoke hover:text-ivory"
+                        className={`flex items-center gap-4 px-6 py-3.5 transition-colors duration-300 ${
+                          active ? "bg-black/20 text-ivory" : "text-smoke hover:text-ivory"
                         }`}
                       >
                         {link.icon}
@@ -91,7 +91,7 @@ export default function MobileNav() {
                   {downloadIcon}
                   Télécharger le CV
                 </a>
-                <p className="mt-4 text-xs text-smoke">© {new Date().getFullYear()} Luca Pourceau</p>
+                <p className="mt-4 text-sm text-smoke">© {new Date().getFullYear()} Luca Pourceau</p>
               </div>
             </motion.nav>
           </>

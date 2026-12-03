@@ -27,14 +27,14 @@ export default function Entry({ title, org, location, from, to, icon, children }
         </span>
       )}
       <div className="min-w-0 flex-1">
-        <p className="label">
+        <h3 className="font-serif text-xl leading-snug">{title}</h3>
+        <p className="text-smoke">
+          {org}, {location}
+        </p>
+        <p className="text-sm text-smoke">
           {from} – {to}
         </p>
-        <h3 className="mt-1 font-serif text-xl leading-snug">{title}</h3>
-        <p className="text-sm text-smoke">
-          {org} · {location}
-        </p>
-        <div className="mt-3 text-sm leading-relaxed text-ivory/85">{children}</div>
+        <div className="mt-3 leading-relaxed text-ivory/85">{children}</div>
       </div>
     </article>
   );

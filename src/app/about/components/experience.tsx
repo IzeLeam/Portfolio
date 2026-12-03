@@ -18,7 +18,7 @@ const experienceList = [
     from: "Sept. 2024",
     to: "aujourd’hui",
     description:
-      "Services de développement et de cybersécurité, du cadrage au support après livraison. Clientèle principalement issue de l’écosystème des créateurs de contenu, sur des projets variés.",
+      "Missions de développement et de cybersécurité pour des clients, pour la plupart des créateurs de contenu.",
   },
   {
     position: "Lead développeur Java",
@@ -55,12 +55,7 @@ const experienceList = [
 export default function Experience() {
   return (
     <section className="panel">
-      <h2 className="panel-title">
-        <svg stroke="currentColor" fill="none" strokeWidth="1.25" viewBox="0 0 24 24" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-          <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
-          <rect width="20" height="14" x="2" y="6" rx="2" />
-        </svg>
-        Expérience
+      <h2 className="panel-title">Expérience
       </h2>
       {experienceList.map((e) => (
         <Entry key={e.company + e.from} title={e.position} org={e.company} location={e.location} from={e.from} to={e.to} icon={e.icon}>
