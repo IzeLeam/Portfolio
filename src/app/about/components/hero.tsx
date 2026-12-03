@@ -20,7 +20,7 @@ export default function Hero() {
             </div>
             <div className="z-10 rounded-full overflow-hidden w-16 h-16 sm:w-24 sm:h-24 lg:w-32 lg:h-32 border-2 sm:border-4 border-[#212121] absolute top-1/2 translate-y-3/6 md:translate-y-4/6 lg:-translate-y-1/6 left-3 sm:left-4 lg:left-6">
                 <Image
-                    src="/pfp.jpg"
+                    src="/pfp.png"
                     alt="Profile Picture"
                     fill
                     className="object-cover"

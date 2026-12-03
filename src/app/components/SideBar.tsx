@@ -9,7 +9,7 @@ import { motion } from "framer-motion";
 const profile = () => (
   <div className="flex flex-col items-start mb-2 sm:mb-4 p-2 sm:p-4 text-ellipsis">
     <Image
-      src="/pfp.jpg"
+      src="/pfp.png"
       alt="Profile Picture"
       width={1256}
       height={1256}

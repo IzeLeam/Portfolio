@@ -52,7 +52,7 @@ export default function MobileNav() {
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-3">
             <Image
-              src="/pfp.jpg"
+              src="/pfp.png"
               alt="Profile Picture"
               width={40}
               height={40}

@@ -88,7 +88,7 @@ export default function RootLayout({
       'https://github.com/IzeLeam',
       'https://www.linkedin.com/in/luca-pourceau'
     ],
-    image: `${siteUrl}/pfp.jpg`,
+    image: `${siteUrl}/pfp.png`,
     knowsAbout: [
       'Cybersecurity',
       'Web Development',
@@ -116,7 +116,7 @@ export default function RootLayout({
   return (
     <html lang="fr">
       <head>
-        <link rel="preload" as="image" href="/pfp.jpg" />
+        <link rel="preload" as="image" href="/pfp.png" />
         <meta name="theme-color" content="#000000" />
         <meta name="color-scheme" content="dark only" />
         <meta name="author" content={fullName} />

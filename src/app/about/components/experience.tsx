@@ -11,7 +11,7 @@ const experienceList = [
     from: "Mars 2026",
     to: "Août 2026",
     icon: "orange.png",
-    description: "Etude, concetion et déploiement d'une application web de monitoring synthétique avec notifications automatiques. Support OTP, éditeur no-code personnalisé, assistant IA intégré. Python, Angular, Robot Framework, FastAPI, MCP, PostgreSQL, Docker, Gitlab CI/CD.",
+    description: "Étude, conception et déploiement d'une application web de monitoring synthétique avec notifications automatiques. Support OTP, éditeur no-code personnalisé, assistant IA intégré. Python, Angular, Robot Framework, FastAPI, MCP, PostgreSQL, Docker, Gitlab CI/CD.",
   },
   {
     position: "Développeur Full-Stack",

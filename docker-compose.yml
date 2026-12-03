@@ -1,0 +1,20 @@
+services:
+  portfolio:
+    container_name: portfolio
+    restart: unless-stopped
+    build:
+      context: .
+      dockerfile: Dockerfile
+    networks:
+      - traefik
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.portfolio.rule=Host(`portfolio.lucaprc.fr`)"
+      - "traefik.http.routers.portfolio.entrypoints=websecure"
+      - "traefik.http.routers.portfolio.tls.certresolver=letsencrypt"
+      - "traefik.http.services.portfolio.loadbalancer.server.port=3000"
+      - "traefik.http.routers.portfolio.middlewares=default-public@file"
+
+networks:
+  traefik:
+    external: true

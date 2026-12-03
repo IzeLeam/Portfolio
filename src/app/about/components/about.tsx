@@ -4,18 +4,18 @@ import React, { useState } from "react";
 
 export default function About() {
   const [expanded, setExpanded] = useState(false);
-  const preview = "Diplomé d&apos;un Master en Cybersécurité, j&apos;ai également 4 ans d'expérience dans le domaine informatique en tant que développeur mais aussi en tant que chef de projet. Mon expérience a été principalement acquise dans le domaine du conseil aux clients en tant qu&apos;indépendant. Leader dynamique, je privilégie le partenariat et le travail en équipe pour atteindre les objectifs...";
+  const preview = "Diplomé d’un Master en Cybersécurité, j’ai également 4 ans d’expérience dans le domaine informatique en tant que développeur mais aussi en tant que chef de projet. Mon expérience a été principalement acquise dans le domaine du conseil aux clients en tant qu’indépendant. Leader dynamique, je privilégie le partenariat et le travail en équipe pour atteindre les objectifs...";
   const full = (
     <>
-      Diplomé d&apos;un Master en Cybersécurité, j&apos;ai également 4 ans d&apos;expérience dans le domaine informatique en tant que développeur mais aussi en tant que chef de projet. Mon expérience a été principalement acquise dans le domaine du conseil aux clients en tant qu&apos;indépendant. Leader dynamique, je privilégie le partenariat et le travail en équipe pour atteindre les objectifs.
+      Diplomé d’un Master en Cybersécurité, j’ai également 4 ans d’expérience dans le domaine informatique en tant que développeur mais aussi en tant que chef de projet. Mon expérience a été principalement acquise dans le domaine du conseil aux clients en tant qu’indépendant. Leader dynamique, je privilégie le partenariat et le travail en équipe pour atteindre les objectifs.
       <br />
-      - Grande capacité à initier le changement, à le gérer et à s&apos;y adapter
+      - Grande capacité à initier le changement, à le gérer et à s’y adapter
       <br />
       - Solides capacités à mettre en place des équipes mobilisées et efficaces
       <br />
       - Capable de proposer des solutions innovantes
       <br />
-      - Orienté vers la satisfaction du client et la valeur ajoutée à l&apos;entreprise
+      - Orienté vers la satisfaction du client et la valeur ajoutée à l’entreprise
     </>
   );
   return (
